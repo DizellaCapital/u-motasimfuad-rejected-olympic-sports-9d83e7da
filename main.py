@@ -11,6 +11,7 @@ import os
 import pathlib
 
 # Entry writes to $MAKEFUN_OUTPUT_DIR/entry.txt; read-back verified.
+# Twist is self-referential: replying — the email's purpose — disqualifies.
 
 LINE = (
     "Synchronized Sighing: two athletes sigh in perfect unison at the "

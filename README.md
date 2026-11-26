@@ -13,8 +13,7 @@ most 200 characters. The line is the whole entry.
 
 130 characters. A broadcast-plausible event name, a concrete artefact (the
 Monday group email), and a self-referential twist in the final clause: the
-athlete who actually replies — the thing the email is for — is the one who
-loses.
+athlete who actually replies — the thing the email is for — is the one who loses. The event name echoes synchronized swimming — a real Olympic discipline — which is what makes the invented sport sound broadcast-plausible.
 
 ## Run it
 
