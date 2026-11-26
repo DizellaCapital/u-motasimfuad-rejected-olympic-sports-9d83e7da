@@ -10,6 +10,8 @@ entry.txt in the output directory.
 import os
 import pathlib
 
+# Entry writes to $MAKEFUN_OUTPUT_DIR/entry.txt; read-back verified.
+
 LINE = (
     "Synchronized Sighing: two athletes sigh in perfect unison at the "
     "Monday group email \u2014 the first to actually reply is disqualified."
